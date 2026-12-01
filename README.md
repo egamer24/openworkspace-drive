@@ -10,13 +10,9 @@ open in the browser. Apps reach it through the API and MCP tools, with
 
 ## Compatibility
 
-Developed and tested against `@open-workspace/core` and `@open-workspace/email`
-from iivankin/openworkspace@8d61918 (`master` after 0.4.2). `package.json`
-declares `"@open-workspace/core": ">=0.4.3"`, the first release that will
-contain that code. Drive only uses module APIs that 0.4.2 already exports
-(`WorkspaceModuleInfra.env`/`routes`, `requirePermission`, `teamMembership`,
-`runBinaryResourceTool`, ...), so it may well work on 0.4.2, but that hasn't
-been tested.
+**Requires `@open-workspace/core` 0.5.0 or later.** 0.5.0 moved core's tables
+to `@open-workspace/core/schema`, so earlier releases don't work. `package.json`
+declares the peer dependency `"@open-workspace/core": ">=0.5.0"`.
 
 Drive doesn't need the mail module.
 
@@ -254,18 +250,6 @@ left out of the module, or changed:
   items per folder. Search covers your own files only.
 
 ## Developing
-
-Until core 0.4.3 is on npm, the dev dependencies on `@open-workspace/core` and
-`@open-workspace/email` (email is only for the dev demo) point at tarballs in
-`.core/`, which is gitignored. To build them from an installed checkout of
-iivankin/openworkspace at 8d61918 or later, run:
-
-```sh
-bun scripts/pack-core.ts ../openworkspace
-bun install
-```
-
-Then:
 
 ```sh
 bun run typecheck

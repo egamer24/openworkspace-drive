@@ -6,19 +6,21 @@ import {
   hashToken,
   mailboxAddressPredicate,
   mailboxAddressSql,
-  mailboxes,
   oauthScope,
   overRateLimit,
   randomToken,
   rateLimitedResponse,
   requireAuth,
   requirePermission,
-  teamMembership,
-  teams,
-  users,
   zValidator,
 } from "@open-workspace/core/module";
 import type { AppEnv } from "@open-workspace/core/module";
+import {
+  mailboxes,
+  teamMembership,
+  teams,
+  users,
+} from "@open-workspace/core/schema";
 import { required } from "@open-workspace/core/shared";
 import { and, asc, desc, eq, isNotNull, isNull, ne, sql } from "drizzle-orm";
 import type { SQL } from "drizzle-orm";

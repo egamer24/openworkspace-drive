@@ -1,6 +1,5 @@
 node_modules
 .alchemy
 .env
-.core
 test-results
 .DS_Store

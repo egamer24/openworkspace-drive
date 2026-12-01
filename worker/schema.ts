@@ -1,4 +1,4 @@
-import { teams, users } from "@open-workspace/core/module";
+import { teams, users } from "@open-workspace/core/schema";
 import { sql } from "drizzle-orm";
 import type { AnySQLiteColumn } from "drizzle-orm/sqlite-core";
 import {

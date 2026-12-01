@@ -1,5 +1,5 @@
 import { createDb } from "@open-workspace/core/module";
-import type { users } from "@open-workspace/core/module";
+import { users } from "@open-workspace/core/schema";
 import { eq, sql } from "drizzle-orm";
 
 import {

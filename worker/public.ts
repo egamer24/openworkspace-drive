@@ -2,9 +2,9 @@ import {
   createDb,
   hashToken,
   overRateLimit,
-  users,
 } from "@open-workspace/core/module";
 import type { AppEnv } from "@open-workspace/core/module";
+import { users } from "@open-workspace/core/schema";
 import { and, eq, sql } from "drizzle-orm";
 import { Hono } from "hono";
 import type { Context } from "hono";

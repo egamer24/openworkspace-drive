@@ -689,8 +689,8 @@ describe("sharing", () => {
     expect(refused.status).toBe(404);
 
     const leaves = await call(admin, `/api/admin/teams/person/${teammate.id}`, {
-      method: "PUT",
-      json: { teamIds: [] },
+      method: "PATCH",
+      json: { add: [], remove: [teamId] },
     });
 
     expect(leaves.status).toBe(200);
